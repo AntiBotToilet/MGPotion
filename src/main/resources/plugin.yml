@@ -1,0 +1,17 @@
+name: MGPotion
+version: '2.1'
+main: good.mc.potion.MGPotion
+api-version: '1.20'
+authors: [Goodmodn, MailsGlob]
+description: Добавляет на ваш сервер стаки зелий и зелья третьего уровня.
+commands:
+  givepotion:
+    description: Выдаёт супер-зелье.
+    usage: /givepotion <тип> <количество>
+    permission: mgpotion.give
+    permission-message: "§cНет прав на использование этой команды."
+    aliases: [mgpotion, mgp]
+permissions:
+  mgpotion.give:
+    description: Разрешает использовать /givepotion
+    default: op

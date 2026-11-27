@@ -1,0 +1,53 @@
+# Разработчики плагина: MailsGlob и Goodmodn
+# Версия 2.1
+
+# ===== Настройки стакания =====
+stacker:
+  stack:
+    potion: 64
+    splash-potion: 1
+
+# ===== Настройки объединения в наковальне =====
+anvil:
+  settings: # Можно ли будет объединить определённые зелья
+    strength: true
+    speed: true
+    jump: true
+    heal: true
+    regen: true
+
+  exp-prices: # Стоимость в опыте
+    default: 20
+    strength: 30
+    speed: 30
+    jump: 20
+    heal: 60
+    regen: 45
+
+  sounds:
+    strength: "ENTITY_PLAYER_LEVELUP"
+    speed: "ENTITY_PLAYER_LEVELUP"
+    jump: "ENTITY_PLAYER_LEVELUP"
+    heal: "ENTITY_PLAYER_LEVELUP"
+    regen: "ENTITY_PLAYER_LEVELUP"
+
+  names:
+    strength: "&4Улучшенное зелье силы"
+    speed: "&bУлучшенное зелье скорости"
+    jump: "&aУлучшенное зелье прыжка"
+    heal: "&cУлучшенное зелье лечения"
+    regen: "&5Улучшенное зелье регенерации"
+
+  potion-durations: # Время действия в секундах
+    strength: 3600
+    speed: 3600
+    jump: 3600
+    heal: 0
+    regen: 900
+
+  potion-levels:
+    strength: 3
+    speed: 3
+    jump: 3
+    heal: 3
+    regen: 3
